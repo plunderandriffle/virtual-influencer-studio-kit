@@ -1,0 +1,5 @@
+name: "fish_audio_pace"
+title: "Fish Audio pace control"
+description: "Set and verify a Fish Audio narration pace with the per-request prosody speed parameter, measured from decoded audio instead of trusting voice settings."
+category: "Work and knowledge"
+include_in_prompt: true

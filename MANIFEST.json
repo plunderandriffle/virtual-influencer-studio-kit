@@ -1,0 +1,76 @@
+{
+  "kit": "virtual-influencer-studio-kit",
+  "version": "1.0.0",
+  "generated": "2026-12-08",
+  "note": "sha256 + byte size for every content file; re-verified against disk at generation. A handover that doesn't match its manifest doesn't ship.",
+  "files": {
+    "AGENT37-BUILD.md": {
+      "sha256": "042faeb0613673ea5c415e2844f2379ff77944f6e15c70ebb094a7155b7edd81",
+      "bytes": 10799
+    },
+    "BUILD-PROMPT.md": {
+      "sha256": "d825829c046675d8a2c32fd67da51a3cf9662da080aebd14cdb9ff5e4bca3610",
+      "bytes": 12862
+    },
+    "EXECUTOR.md": {
+      "sha256": "0dbc77a3fa77228696f4cbe0ad309e994ee541ee23d8b4ba2d068b53f16097c9",
+      "bytes": 14045
+    },
+    "KEYS.md": {
+      "sha256": "c71c769eb2658de2cd11360a6b268c9f9e8708cd7b71d0d760b155add2f4cf54",
+      "bytes": 4665
+    },
+    "ONBOARDING-AUDIT.md": {
+      "sha256": "e9f6104668c1951f4be69c83a743a9800fe66a3b9a0c3ee9e85a65763df1ec21",
+      "bytes": 3779
+    },
+    "README.md": {
+      "sha256": "e59084e3af272a01dc672552463e38d1acc576a4f81b1c2a988e4ebc03b86ab5",
+      "bytes": 14290
+    },
+    "SCHEMA.md": {
+      "sha256": "4b42fa2c6b912f00d159e055f69f18fb8089b1dd0888c5a46d73470103e3db06",
+      "bytes": 8443
+    },
+    "VERSION": {
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "bytes": 6
+    },
+    "screenshots/01-home-board.png": {
+      "sha256": "253debb3fa443cff7c6ae0f1cc9395b3818071aeee1784f0477f79bba1edc8ff",
+      "bytes": 227321
+    },
+    "screenshots/02-ada-opening-and-reaction-panel.png": {
+      "sha256": "35e7e75255c932610857c43635d1381d28cb845e7efc4b57502390888a4df2b1",
+      "bytes": 327476
+    },
+    "screenshots/03-character-and-clips.png": {
+      "sha256": "a9e988ff95fc52dd5184f2e31a3524df53b1f89f9b6a74cde6c93158b0b8d8ef",
+      "bytes": 134599
+    },
+    "screenshots/04-mobile-board.png": {
+      "sha256": "6ea4cbcc4e5658229b1fa50ac8a83a2f6fad4d9f1bf128ce16e50987ee867113",
+      "bytes": 71043
+    },
+    "screenshots/README.md": {
+      "sha256": "0c458b8973c9a2f4c0abb0a553315308a1c1fba940263772ce32315be740e47e",
+      "bytes": 2765
+    },
+    "skills/design_engine/SKILL.md": {
+      "sha256": "815adf5b1b07629a49189db38f6b05864298f846c879a326eca70f8049943fdd",
+      "bytes": 4215
+    },
+    "skills/design_engine/skill.yaml": {
+      "sha256": "5c306113d40787465034d5e0f724571df9f8a3f0abf5492fb3e97199c91add57",
+      "bytes": 331
+    },
+    "skills/fish_audio_pace/SKILL.md": {
+      "sha256": "acf66ebcfe26298e5bfd324f91b61775fe42abcd2cfaa28b286cd84f5eeffecf",
+      "bytes": 7477
+    },
+    "skills/fish_audio_pace/skill.yaml": {
+      "sha256": "e3c5e8c393c13493a12ff02fe112a66e3e82f10275a6a41840a28779808f0f96",
+      "bytes": 280
+    }
+  }
+}
