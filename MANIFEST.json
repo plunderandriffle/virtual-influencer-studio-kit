@@ -1,7 +1,7 @@
 {
   "kit": "virtual-influencer-studio-kit",
   "version": "1.0.0",
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "note": "sha256 + byte size for every content file; re-verified against disk at generation. A handover that doesn't match its manifest doesn't ship.",
   "files": {
     "AGENT37-BUILD.md": {
@@ -9,8 +9,8 @@
       "bytes": 10799
     },
     "BUILD-PROMPT.md": {
-      "sha256": "d825829c046675d8a2c32fd67da51a3cf9662da080aebd14cdb9ff5e4bca3610",
-      "bytes": 12862
+      "sha256": "150a3acc653a65dc805b55e8341aadf3f9544d2276204baa1e3a3de91bb38c8b",
+      "bytes": 13194
     },
     "EXECUTOR.md": {
       "sha256": "0dbc77a3fa77228696f4cbe0ad309e994ee541ee23d8b4ba2d068b53f16097c9",
@@ -25,8 +25,8 @@
       "bytes": 3779
     },
     "README.md": {
-      "sha256": "e59084e3af272a01dc672552463e38d1acc576a4f81b1c2a988e4ebc03b86ab5",
-      "bytes": 14290
+      "sha256": "95887780239029423746f39c56a9ad6d73dc236fd590c4aca50a986276437612",
+      "bytes": 14622
     },
     "SCHEMA.md": {
       "sha256": "4b42fa2c6b912f00d159e055f69f18fb8089b1dd0888c5a46d73470103e3db06",

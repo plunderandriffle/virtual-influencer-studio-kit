@@ -1,5 +1,7 @@
 # BUILD-PROMPT — Virtual Influencer Studio (kit v1.0.0)
 
+> **See the build first:** before building, view every image in `screenshots/` (captions in `screenshots/README.md`) — real captures of the original Space, no mockups. Match your rebuild's layout, copy hierarchy, and flows against them, and compare your finished home view (desktop + mobile) against them before calling it done.
+
 Paste this whole file into the receiving agent. It is written for **any capable agent** — a Muse, an Agent37 Hermes instance, OpenClaw, Claude Code. Capabilities are named generically (shell, git, python 3, ffmpeg, an MCP client, REST/HTTPS, file read/write) — never a single platform's tool as the only route. Where the Muse path and the outside-Muse path differ, the difference is the platform, never the rules (the outside-Muse path is `AGENT37-BUILD.md` in this kit).
 
 ## Ground rules (read first, they do not bend)

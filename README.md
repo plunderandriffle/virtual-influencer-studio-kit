@@ -1,5 +1,7 @@
 # Virtual Influencer Studio — Replication Kit
 
+> **See the build first:** before building, view every image in `screenshots/` (captions in `screenshots/README.md`) — real captures of the original Space, no mockups. Match your rebuild's layout, copy hierarchy, and flows against them, and compare your finished home view (desktop + mobile) against them before calling it done.
+
 **Version:** 1.0.0 · **Space slug:** `virtual-influencer-studio` · **Distribution lane:** Lane 1 — the unchanged house Space sells only on the house shelf via the seller's affiliate link; a genuine rebuild is the seller's own product on their own storefront.
 **Sale state:** this kit is **not listed anywhere yet**. Its git repo and kit page have **not been created** — creating them is a separate, later approval (pipeline stages S2/S3). Nothing in this folder publishes or sells itself.
 
